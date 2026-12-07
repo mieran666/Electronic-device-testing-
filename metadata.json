@@ -1,0 +1,6 @@
+{
+  "name": "معرف الأجهزة الإلكترونية",
+  "description": "AI-powered 64-bit Android hardware identifier, side-by-side spec comparator, and Arabic/English voice advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
